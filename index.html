@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Cityview Park &amp; Resort — Own Land in Abuja's Fastest-Growing Corridor | Braudy Global</title>
+<meta name="description" content="Own verified land at Cityview Park & Resort, minutes from Idu Train Station. Flexible payment plans from ₦750,000. A future-ready resort community in Abuja by Braudy Global." />
+<meta name="theme-color" content="#ffffff" />
+
+<!-- Open Graph -->
+<meta property="og:title" content="Own Land in Abuja's Fastest-Growing Corridor — From ₦750,000" />
+<meta property="og:description" content="Cityview Park & Resort — verified title, flexible payment plans, real appreciation. Minutes from Idu Train Station." />
+<meta property="og:type" content="website" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+<style>
+  :root {
+    --gold: #c8972b;
+    --gold-bright: #ffd400;
+    --gold-soft: #e0a92f;
+    --gold-pale: #fef9ed;
+    --gold-tint: #fffbf2;
+    --cream: #fdfaf5;
+    --ink: #1a1a1a;
+    --ink-soft: #2d2d2d;
+    --text: #1a1a1a;
+    --text-soft: #4a4a4a;
+    --muted: #6b6b6b;
+    --white: #ffffff;
+    --line: rgba(26, 26, 26, 0.08);
+    --line-gold: rgba(200, 151, 43, 0.15);
+    --wa: #25d366;
+    --sans: "Inter", system-ui, -apple-system, sans-serif;
+    --radius: 16px;
+    --shadow: 0 12px 40px -12px rgba(0, 0, 0, 0.12);
+    --shadow-lg: 0 20px 60px -15px rgba(0, 0, 0, 0.15);
+    --max: 1180px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+
+  body {
+    font-family: var(--sans);
+    background: var(--white);
+    color: var(--text);
+    line-height: 1.65;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--sans);
+    line-height: 1.12;
+    font-weight: 300;
+    letter-spacing: -0.02em;
+    color: var(--text);
+  }
+
+  a { color: inherit; text-decoration: none; }
+  img { max-width: 100%; display: block; }
+
+  .wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 24px; }
+
+  .gold { color: var(--gold-soft); }
+
+  /* ---------- Buttons ---------- */
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 10px;
+    padding: 16px 32px; border-radius: 60px; font-weight: 600; font-size: 1rem;
+    cursor: pointer; border: 0; font-family: var(--sans); transition: transform .2s ease, box-shadow .3s ease, background .3s ease;
+    text-align: center; line-height: 1.2;
+  }
+  .btn:active { transform: scale(0.97); }
+  .btn-gold {
+    background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+    color: #1a1a1a; box-shadow: 0 8px 24px -8px rgba(200, 151, 43, 0.4);
+  }
+  .btn-gold:hover { transform: translateY(-2px); box-shadow: 0 12px 32px -8px rgba(200, 151, 43, 0.5); }
+  .btn-wa { background: var(--wa); color: #fff; box-shadow: 0 8px 24px -8px rgba(37, 211, 102, 0.35); }
+  .btn-wa:hover { transform: translateY(-2px); box-shadow: 0 12px 32px -8px rgba(37, 211, 102, 0.5); }
+  .btn-ghost { background: transparent; color: var(--text); border: 1.5px solid var(--line); }
+  .btn-ghost:hover { border-color: var(--gold); color: var(--gold); background: rgba(200,151,43,.03); }
+  .btn-lg { padding: 18px 36px; font-size: 1.05rem; }
+
+  .wa-ico { width: 20px; height: 20px; flex: none; }
+
+  /* ---------- Header ---------- */
+  header {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    padding: 20px 0; transition: background .3s ease, padding .3s ease, box-shadow .3s ease, border-color .3s ease;
+    background: rgba(18, 16, 14, 0.94); backdrop-filter: blur(12px); border-bottom: 1px solid rgba(255,255,255,.08);
+  }
+  header.scrolled {
+    background: rgba(18, 16, 14, 0.98); padding: 14px 0;
+    box-shadow: 0 2px 20px rgba(0,0,0,.28);
+  }
+  .nav { display: flex; align-items: center; justify-content: space-between; }
+  .logo { display: inline-flex; align-items: center; padding: 2px 0; }
+  .logo img { height: 34px; width: auto; display: block; }
+  .nav-links { display: flex; align-items: center; gap: 32px; }
+  .nav-links a.link { font-size: .95rem; font-weight: 500; color: rgba(255,255,255,.72); transition: color .2s; }
+  .nav-links a.link:hover { color: #fff; }
+  .nav-cta { padding: 11px 24px; font-size: .9rem; }
+  .burger { display: none; background: none; border: 0; cursor: pointer; width: 44px; height: 44px; flex-direction: column; gap: 5px; align-items: center; justify-content: center; }
+  .burger span { width: 24px; height: 2px; background: #fff; border-radius: 2px; transition: .3s; }
+  .burger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .burger.open span:nth-child(2) { opacity: 0; }
+  .burger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  .mobile-menu {
+    position: fixed; inset: 0 0 0 auto; width: min(320px, 82vw); z-index: 99;
+    background: var(--white); border-left: 1px solid var(--line);
+    transform: translateX(100%); transition: transform .35s cubic-bezier(.4,0,.2,1);
+    padding: 100px 30px 40px; display: flex; flex-direction: column; gap: 6px;
+    box-shadow: -10px 0 40px rgba(0,0,0,.08);
+  }
+  .mobile-menu.open { transform: translateX(0); }
+  .mobile-menu a.link { padding: 14px 0; border-bottom: 1px solid var(--line); font-weight: 500; color: var(--text); }
+  .mobile-menu .btn { margin-top: 20px; }
+  .overlay { position: fixed; inset: 0; background: rgba(0,0,0,.3); z-index: 98; opacity: 0; visibility: hidden; transition: .3s; }
+  .overlay.open { opacity: 1; visibility: visible; }
+
+  /* ---------- Hero ---------- */
+  .hero {
+    position: relative; min-height: 100vh; display: flex; align-items: center;
+    padding: 150px 0 90px; overflow: hidden;
+    background:
+      radial-gradient(1000px 560px at 82% 8%, rgba(200,151,43,0.12), transparent 62%),
+      radial-gradient(800px 600px at 5% 95%, rgba(200,151,43,0.06), transparent 58%),
+      linear-gradient(180deg, var(--gold-tint), var(--white));
+  }
+  .hero::after {
+    content: ""; position: absolute; inset: 0; pointer-events: none;
+    background-image: linear-gradient(rgba(200,151,43,.05) 1px, transparent 1px), linear-gradient(90deg, rgba(200,151,43,.05) 1px, transparent 1px);
+    background-size: 64px 64px; -webkit-mask-image: radial-gradient(circle at 75% 25%, #000, transparent 70%); mask-image: radial-gradient(circle at 75% 25%, #000, transparent 70%); opacity: .8;
+  }
+  .hero .wrap { position: relative; z-index: 2; }
+  .hero-grid { display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 56px; align-items: center; }
+
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 9px; padding: 8px 16px; border-radius: 60px;
+    background: rgba(200,151,43,0.08); border: 1px solid var(--line-gold); color: var(--gold);
+    font-size: .8rem; font-weight: 600; letter-spacing: .04em; margin-bottom: 28px;
+  }
+  .eyebrow .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--gold); box-shadow: 0 0 0 4px rgba(200,151,43,.16); animation: pulse 2s infinite; }
+  @keyframes pulse { 0%,100%{ box-shadow: 0 0 0 3px rgba(200,151,43,.2);} 50%{ box-shadow: 0 0 0 8px rgba(200,151,43,0);} }
+
+  .hero h1 { font-size: clamp(2.4rem, 6vw, 54px); font-weight: 300; margin-bottom: 24px; letter-spacing: -0.03em; }
+  .hero h1 .hl { font-weight: 500; color: var(--gold); }
+  .hero p.sub { font-size: clamp(1.02rem, 1.7vw, 1.18rem); color: var(--text-soft); max-width: 560px; margin-bottom: 22px; font-weight: 400; }
+  .urgency {
+    display: flex; align-items: center; gap: 12px; padding: 14px 18px; border-radius: 12px;
+    background: linear-gradient(90deg, rgba(200,151,43,0.09), transparent);
+    border-left: 3px solid var(--gold); margin-bottom: 32px; font-weight: 500; color: var(--text); font-size: .96rem;
+  }
+  .urgency svg { flex: none; color: var(--gold); }
+  .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 38px; }
+
+  .hero-stats { display: flex; gap: 40px; flex-wrap: wrap; }
+  .hero-stats .st .n { font-size: 2rem; font-weight: 300; color: var(--text); letter-spacing: -0.02em; }
+  .hero-stats .st .l { font-size: .82rem; color: var(--muted); letter-spacing: .02em; }
+  .hero-stats .st .n .cur { color: var(--gold); font-weight: 400; }
+
+  /* Hero visual card */
+  .hero-card {
+    position: relative; border-radius: 22px; overflow: hidden;
+    border: 1px solid var(--line-gold); box-shadow: var(--shadow-lg);
+    aspect-ratio: 3 / 3.4;
+    background-image:
+      linear-gradient(180deg, rgba(20,16,8,0.15) 18%, rgba(20,16,8,0.92)),
+      url("assets/city view flyer.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+  .hero-card .badge-title { position: absolute; top: 20px; left: 20px; right: 20px; display: flex; justify-content: space-between; align-items: flex-start; }
+  .hero-card .chip { padding: 7px 14px; border-radius: 30px; background: rgba(255,255,255,.14); backdrop-filter: blur(6px); border: 1px solid rgba(255,255,255,.18); font-size: .72rem; font-weight: 600; color: #fff; letter-spacing: .08em; }
+  .hero-card .verify { display: flex; align-items: center; gap: 6px; color: var(--gold-bright); font-size: .78rem; font-weight: 600; }
+  .hero-card .card-body { position: absolute; bottom: 0; left: 0; right: 0; padding: 28px; }
+  .hero-card .card-body h3 { font-size: 1.7rem; margin-bottom: 8px; color: #fff; font-weight: 400; }
+  .hero-card .card-body .loc { display: flex; align-items: center; gap: 7px; color: rgba(255,255,255,.7); font-size: .9rem; margin-bottom: 20px; }
+  .hero-card .price-row { display: flex; align-items: flex-end; justify-content: space-between; padding-top: 18px; border-top: 1px solid rgba(255,255,255,.16); }
+  .hero-card .price-row .from { font-size: .78rem; color: rgba(255,255,255,.65); }
+  .hero-card .price-row .amt { font-size: 2rem; font-weight: 300; color: var(--gold-bright); letter-spacing: -0.01em; }
+  .hero-card .price-row .tag { font-size: .74rem; color: rgba(255,255,255,.65); text-align: right; }
+
+  /* ---------- Sections ---------- */
+  section { position: relative; }
+  .section { padding: 104px 0; }
+  .section-head { max-width: 740px; margin: 0 auto 60px; text-align: center; }
+  .kicker { display: inline-block; font-family: var(--sans); font-size: .78rem; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--gold); margin-bottom: 18px; }
+  .section-head h2 { font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 300; margin-bottom: 20px; letter-spacing: -0.03em; }
+  .section-head p { color: var(--text-soft); font-size: 1.08rem; font-weight: 400; }
+
+  /* Alternating backgrounds for luxury rhythm */
+  .bg-white { background: var(--white); }
+  .bg-cream { background: var(--cream); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+  .bg-gold  { background: linear-gradient(180deg, var(--gold-tint), var(--gold-pale)); border-top: 1px solid var(--line-gold); border-bottom: 1px solid var(--line-gold); }
+  .bg-black { background: #0f0e0d; border-top: 1px solid rgba(255,255,255,.06); border-bottom: 1px solid rgba(255,255,255,.06); }
+  .bg-black .kicker { color: var(--gold-bright); }
+  .bg-black .section-head h2 { color: #fff; }
+  .bg-black .section-head p { color: rgba(255,255,255,.65); }
+
+  /* Why Cityview */
+  .why-intro { max-width: 780px; margin: 0 auto 52px; text-align: center; color: var(--text-soft); font-size: 1.15rem; font-weight: 400; line-height: 1.7; }
+  .why-intro strong { color: var(--text); font-weight: 600; }
+  .cards-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; }
+  .feat {
+    background: var(--white); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 34px 28px; transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease;
+  }
+  .feat:hover { transform: translateY(-6px); border-color: var(--line-gold); box-shadow: var(--shadow); }
+  .feat .ico {
+    width: 54px; height: 54px; border-radius: 14px; display: grid; place-items: center; margin-bottom: 22px;
+    background: linear-gradient(135deg, var(--gold-pale), rgba(200,151,43,.1)); color: var(--gold); border: 1px solid var(--line-gold);
+  }
+  .feat h3 { font-size: 1.22rem; margin-bottom: 12px; color: var(--text); font-weight: 500; letter-spacing: -0.01em; }
+  .feat p { color: var(--muted); font-size: .96rem; }
+
+  /* Pricing */
+  .pricing-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; margin-bottom: 36px; }
+  .price-card {
+    background: var(--white); border: 1px solid var(--line);
+    border-radius: var(--radius); padding: 34px 28px; position: relative; transition: transform .3s ease, border-color .3s ease, box-shadow .3s ease; overflow: hidden;
+  }
+  .price-card:hover { transform: translateY(-6px); border-color: var(--gold); box-shadow: var(--shadow-lg); }
+  .price-card.popular { border-color: var(--gold); box-shadow: var(--shadow); }
+  .price-card.popular::before {
+    content: "POPULAR"; position: absolute; top: 16px; right: -32px; transform: rotate(45deg);
+    background: linear-gradient(135deg, var(--gold-bright), var(--gold)); color: #1a1a1a;
+    font-size: .58rem; font-weight: 700; letter-spacing: .1em; padding: 5px 40px;
+  }
+  .price-card .size { font-size: 1.85rem; font-weight: 300; color: var(--text); margin-bottom: 4px; letter-spacing: -0.02em; }
+  .price-card .size span { font-size: .95rem; color: var(--gold); font-weight: 500; }
+  .price-card .divider { height: 1px; background: var(--line); margin: 22px 0; }
+  .price-card .row { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 14px; }
+  .price-card .row .lbl { font-size: .82rem; color: var(--muted); }
+  .price-card .row .out { font-size: 1.4rem; font-weight: 400; color: var(--text); }
+  .price-card .row .dep { font-size: 1.4rem; font-weight: 500; color: var(--gold); }
+  .price-card .btn { width: 100%; margin-top: 14px; padding: 13px; font-size: .92rem; }
+  .pricing-note {
+    text-align: center; max-width: 740px; margin: 0 auto; color: var(--text-soft); font-size: 1.02rem;
+    padding: 24px 28px; border: 1px solid var(--line-gold); border-radius: var(--radius); background: var(--white);
+  }
+  .pricing-note strong { color: var(--gold); font-weight: 600; }
+
+  /* Pricing dark mode */
+  .bg-black .price-card { background: rgba(255,255,255,.04); border-color: rgba(255,255,255,.08); }
+  .bg-black .price-card:hover { border-color: var(--gold); background: rgba(255,255,255,.06); }
+  .bg-black .price-card .size { color: #fff; }
+  .bg-black .price-card .divider { background: rgba(255,255,255,.1); }
+  .bg-black .price-card .row .lbl { color: rgba(255,255,255,.5); }
+  .bg-black .price-card .row .out { color: rgba(255,255,255,.85); }
+  .bg-black .pricing-note { background: rgba(255,255,255,.04); border-color: rgba(200,151,43,.25); color: rgba(255,255,255,.7); }
+
+  /* Lifestyle */
+  .life-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+  .life {
+    display: flex; gap: 16px; align-items: flex-start; padding: 28px; border-radius: var(--radius);
+    background: var(--white); border: 1px solid var(--line); transition: border-color .3s, transform .3s, box-shadow .3s;
+  }
+  .life:hover { border-color: var(--line-gold); transform: translateY(-4px); box-shadow: var(--shadow); }
+  .life .ico { width: 48px; height: 48px; border-radius: 12px; flex: none; display: grid; place-items: center; background: linear-gradient(135deg, var(--gold-pale), rgba(200,151,43,.1)); color: var(--gold); border: 1px solid var(--line-gold); }
+  .life h4 { font-size: 1.08rem; color: var(--text); margin-bottom: 6px; font-weight: 600; }
+  .life p { color: var(--muted); font-size: .92rem; }
+  .life-foot { text-align: center; max-width: 740px; margin: 48px auto 0; color: var(--text-soft); font-size: 1.1rem; font-weight: 400; }
+  .life-foot strong { color: var(--text); font-weight: 600; }
+
+  /* Invest Now */
+  .invest { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+  .invest .copy p { color: var(--text-soft); font-size: 1.08rem; margin-bottom: 20px; }
+  .invest .copy p strong { color: var(--text); font-weight: 600; }
+  .invest .copy .punch { font-size: 1.5rem; font-weight: 300; color: var(--gold); line-height: 1.4; letter-spacing: -0.02em; }
+  .invest-visual { display: flex; flex-direction: column; gap: 18px; }
+  .stat-tile {
+    padding: 30px 32px; border-radius: var(--radius); border: 1px solid var(--line-gold);
+    background: var(--white); position: relative; overflow: hidden; box-shadow: var(--shadow);
+  }
+  .stat-tile .big { font-size: 2.6rem; font-weight: 300; color: var(--gold); line-height: 1; letter-spacing: -0.02em; }
+  .stat-tile .lab { color: var(--text-soft); margin-top: 10px; font-size: .96rem; max-width: 82%; }
+  .stat-tile .spark { position: absolute; right: 24px; bottom: 20px; opacity: .35; color: var(--gold); }
+
+  /* How it works */
+  .steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px; counter-reset: step; }
+  .step { position: relative; padding: 36px 28px 30px; background: var(--white); border: 1px solid var(--line); border-radius: var(--radius); transition: border-color .3s, transform .3s, box-shadow .3s; }
+  .step:hover { border-color: var(--line-gold); transform: translateY(-4px); box-shadow: var(--shadow); }
+  .step .num {
+    counter-increment: step; font-weight: 300; font-size: 1.3rem;
+    width: 50px; height: 50px; border-radius: 14px; display: grid; place-items: center; margin-bottom: 22px;
+    background: linear-gradient(135deg, var(--gold-bright), var(--gold)); color: #1a1a1a;
+  }
+  .step .num::before { content: "0" counter(step); }
+  .step h4 { font-size: 1.15rem; color: var(--text); margin-bottom: 10px; font-weight: 600; }
+  .step p { color: var(--muted); font-size: .94rem; }
+
+  /* Steps dark mode */
+  .bg-black .step { background: rgba(255,255,255,.04); border-color: rgba(255,255,255,.08); }
+  .bg-black .step:hover { border-color: var(--gold); background: rgba(255,255,255,.06); }
+  .bg-black .step h4 { color: #fff; }
+  .bg-black .step p { color: rgba(255,255,255,.6); }
+
+  /* Lead form */
+  .lead-box {
+    max-width: 940px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 0;
+    border: 1px solid var(--line-gold); border-radius: 24px; overflow: hidden; box-shadow: var(--shadow-lg); background: var(--white);
+  }
+  .lead-left {
+    padding: 50px 44px; color: #fff;
+    background:
+      radial-gradient(600px 400px at 20% 15%, rgba(255,212,0,.22), transparent 60%),
+      linear-gradient(160deg, #2a2317, #1a160e);
+    display: flex; flex-direction: column; justify-content: center;
+  }
+  .lead-left .kicker { color: var(--gold-bright); }
+  .lead-left h2 { font-size: 2rem; font-weight: 300; margin-bottom: 18px; color: #fff; letter-spacing: -0.02em; }
+  .lead-left h2 .gold { color: var(--gold-bright); font-weight: 500; }
+  .lead-left p { color: rgba(255,255,255,.72); margin-bottom: 30px; }
+  .lead-left .assure { display: flex; flex-direction: column; gap: 15px; }
+  .lead-left .assure div { display: flex; align-items: center; gap: 12px; font-size: .96rem; color: rgba(255,255,255,.92); }
+  .lead-left .assure svg { color: var(--gold-bright); flex: none; }
+  .lead-right { padding: 50px 44px; background: var(--white); }
+  .field { margin-bottom: 20px; }
+  .field label { display: block; font-size: .84rem; font-weight: 600; color: var(--text-soft); margin-bottom: 8px; }
+  .field label .req { color: var(--gold); }
+  .field input, .field select {
+    width: 100%; padding: 14px 16px; border-radius: 11px; border: 1px solid var(--line);
+    background: var(--cream); color: var(--text); font-family: var(--sans); font-size: .98rem; transition: border-color .2s, box-shadow .2s, background .2s;
+  }
+  .field input::placeholder { color: #a8a8a8; }
+  .field input:focus, .field select:focus { outline: none; border-color: var(--gold); background: var(--white); box-shadow: 0 0 0 3px rgba(200,151,43,.12); }
+  .field select { -webkit-appearance: none; appearance: none; background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='14' fill='none' stroke='%236b6b6b' stroke-width='2' viewBox='0 0 24 24'%3E%3Cpath d='M6 9l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 16px center; cursor: pointer; }
+  .field .err { color: #d64545; font-size: .8rem; margin-top: 6px; display: none; }
+  .field.invalid input, .field.invalid select { border-color: #d64545; }
+  .field.invalid .err { display: block; }
+  .lead-right .btn { width: 100%; margin-top: 6px; }
+  .form-note { text-align: center; font-size: .8rem; color: var(--muted); margin-top: 14px; }
+  .form-success { display: none; text-align: center; padding: 30px 10px; }
+  .form-success.show { display: block; }
+  .form-success .ok { width: 68px; height: 68px; border-radius: 50%; background: rgba(37,211,102,.1); border: 1px solid var(--wa); display: grid; place-items: center; margin: 0 auto 20px; color: var(--wa); }
+  .form-success h3 { font-size: 1.5rem; color: var(--text); margin-bottom: 12px; font-weight: 400; }
+  .form-success p { color: var(--muted); margin-bottom: 24px; }
+
+  /* Trust */
+  .trust-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; margin-top: 12px; }
+  .trust-item { display: flex; gap: 18px; padding: 30px; border-radius: var(--radius); background: var(--white); border: 1px solid var(--line); transition: border-color .3s, box-shadow .3s; }
+  .trust-item:hover { border-color: var(--line-gold); box-shadow: var(--shadow); }
+  .trust-item .ico { width: 48px; height: 48px; border-radius: 12px; flex: none; display: grid; place-items: center; background: linear-gradient(135deg, var(--gold-pale), rgba(200,151,43,.1)); color: var(--gold); border: 1px solid var(--line-gold); }
+  .trust-item h4 { color: var(--text); font-weight: 600; font-size: 1.1rem; margin-bottom: 8px; }
+  .trust-item p { color: var(--muted); font-size: .94rem; }
+  .trust-foot { text-align: center; margin-top: 44px; font-size: 1.4rem; color: var(--gold); font-weight: 300; letter-spacing: -0.01em; }
+
+  /* Closing CTA */
+  .closing {
+    text-align: center; padding: 120px 0; color: #fff;
+    background:
+      radial-gradient(900px 500px at 50% 0%, rgba(255,212,0,.16), transparent 60%),
+      linear-gradient(180deg, #2a2317, #1a160e);
+    position: relative; overflow: hidden;
+  }
+  .closing .kicker { color: var(--gold-bright); }
+  .closing h2 { font-size: clamp(2.2rem, 4.6vw, 3.4rem); font-weight: 300; max-width: 820px; margin: 0 auto 24px; color: #fff; letter-spacing: -0.03em; }
+  .closing p { color: rgba(255,255,255,.75); font-size: 1.14rem; max-width: 640px; margin: 0 auto 36px; }
+  .closing .ctas { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+  .closing .btn-ghost { color: #fff; border-color: rgba(255,255,255,.3); }
+  .closing .btn-ghost:hover { border-color: var(--gold-bright); color: var(--gold-bright); background: rgba(255,212,0,.06); }
+  .closing .phone { margin-top: 28px; font-size: 1.05rem; color: rgba(255,255,255,.85); }
+  .closing .phone a { color: var(--gold-bright); font-weight: 600; }
+
+  /* Footer */
+  footer { background: #141210; color: rgba(255,255,255,.7); padding: 56px 0 34px; }
+  .foot-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 30px; flex-wrap: wrap; padding-bottom: 32px; border-bottom: 1px solid rgba(255,255,255,.1); }
+  .foot-brand { max-width: 420px; }
+  .foot-brand .flogo { height: 96px; width: auto; margin-bottom: 24px; }
+  .foot-brand p { color: rgba(255,255,255,.6); font-size: .95rem; }
+  .foot-contact { display: flex; flex-direction: column; gap: 13px; }
+  .foot-contact a { display: flex; align-items: center; gap: 10px; color: rgba(255,255,255,.65); font-size: .95rem; transition: color .2s; }
+  .foot-contact a:hover { color: var(--gold-bright); }
+  .foot-contact svg { color: var(--gold); flex: none; }
+  .foot-bottom { padding-top: 26px; text-align: center; color: rgba(255,255,255,.4); font-size: .85rem; }
+  .foot-bottom .tagline { color: var(--gold); font-weight: 500; }
+
+  /* Floating WhatsApp removed */
+
+  /* Reveal animation */
+  .reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.in { opacity: 1; transform: none; }
+
+  /* ---------- Responsive ---------- */
+  @media (max-width: 980px) {
+    .hero-grid { grid-template-columns: 1fr; gap: 44px; }
+    .hero-card { max-width: 440px; }
+    .cards-4, .pricing-grid, .steps { grid-template-columns: repeat(2, 1fr); }
+    .life-grid { grid-template-columns: repeat(2, 1fr); }
+    .invest { grid-template-columns: 1fr; gap: 40px; }
+    .lead-box { grid-template-columns: 1fr; }
+    .nav-links { display: none; }
+    .burger { display: flex; }
+  }
+  @media (max-width: 600px) {
+    .wrap { padding: 0 18px; }
+    .section { padding: 80px 0; }
+    .cards-4, .pricing-grid, .steps, .life-grid, .trust-grid { grid-template-columns: 1fr; }
+    .hero { padding: 130px 0 70px; }
+    .hero-stats { gap: 26px; }
+    .lead-left, .lead-right { padding: 38px 28px; }
+    .hero-ctas .btn, .closing .ctas .btn { width: 100%; }
+    .btn { padding: 15px 28px; }
+    .btn-lg { padding: 17px 32px; }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    * { scroll-behavior: auto !important; }
+    .reveal { opacity: 1; transform: none; transition: none; }
+    .eyebrow .dot { animation: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header id="header">
+  <div class="wrap nav">
+    <a href="#top" class="logo" aria-label="Braudy Global — Cityview Park & Resort">
+      <img src="assets/braudy-logo.png" alt="Braudy Global" />
+    </a>
+    <nav class="nav-links" aria-label="Primary">
+      <a href="#why" class="link">Why Cityview</a>
+      <a href="#pricing" class="link">Pricing</a>
+      <a href="#lifestyle" class="link">Lifestyle</a>
+      <a href="#how" class="link">How It Works</a>
+      <a href="#lead" class="btn btn-gold nav-cta">Get Estate Details</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<div class="overlay" id="overlay"></div>
+<nav class="mobile-menu" id="mobileMenu" aria-label="Mobile">
+  <a href="#why" class="link">Why Cityview</a>
+  <a href="#pricing" class="link">Pricing</a>
+  <a href="#lifestyle" class="link">Lifestyle</a>
+  <a href="#how" class="link">How It Works</a>
+  <a href="#trust" class="link">Trust</a>
+  <a href="#lead" class="btn btn-gold">Get Estate Details</a>
+</nav>
+
+<span id="top"></span>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="dot"></span> Gousa, Idu — Abuja's fastest-growing corridor</span>
+        <h1>Own Land in Abuja's Fastest-Growing Corridor — <span class="hl">From Just ₦750,000</span></h1>
+        <p class="sub">Cityview Park &amp; Resort sits minutes from Idu Train Station and close to Airport Road, Lifecamp, Jabi and Karimo — one of the most strategically positioned estates in Abuja right now. Verified title. Flexible payment plans. Real, provable appreciation.</p>
+        <div class="urgency">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          <span>Prices rise as each phase sells out. The earlier you buy, the less you pay.</span>
+        </div>
+        <div class="hero-ctas">
+          <a href="#lead" class="btn btn-gold btn-lg">Get Full Estate Details</a>
+          <a href="#lead" class="btn btn-ghost btn-lg">Book a Free Consultation</a>
+        </div>
+        <div class="hero-stats">
+          <div class="st"><div class="n">5<span class="cur"> min</span></div><div class="l">to Idu Train Station</div></div>
+          <div class="st"><div class="n"><span class="cur">₦</span>750K</div><div class="l">Deposit to start</div></div>
+          <div class="st"><div class="n">100%</div><div class="l">Verified title</div></div>
+        </div>
+      </div>
+
+      <div class="hero-card reveal">
+        <div class="badge-title">
+          <span class="chip">RESORT ESTATE</span>
+          <span class="verify">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+            Verified Title
+          </span>
+        </div>
+        <div class="card-body">
+          <h3>Cityview Park &amp; Resort</h3>
+          <div class="loc">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Gousa, Idu &middot; Abuja FCT
+          </div>
+          <div class="price-row">
+            <div>
+              <div class="from">Deposit from</div>
+              <div class="amt">₦750,000</div>
+            </div>
+            <div class="tag">200 – 1,000 SQMS<br>plots available</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ WHY CITYVIEW ============ -->
+<section class="section bg-white" id="why">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">Why Cityview</span>
+      <h2>The estate that turns early buyers into <span class="gold">"I wish I'd bought more"</span></h2>
+    </div>
+    <div class="cards-4">
+      <div class="feat reveal">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <h3>Prime, strategic location</h3>
+        <p>5 minutes from Idu Train Station, with fast access to Airport Road, Lifecamp, Jabi and Karimo — four of Abuja's busiest, most valuable corridors.</p>
+      </div>
+      <div class="feat reveal">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <h3>100% verified title</h3>
+        <p>Every plot is legally vetted before it ever reaches a buyer, so you invest with total peace of mind.</p>
+      </div>
+      <div class="feat reveal">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1v22M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div>
+        <h3>Flexible entry, real ownership</h3>
+        <p>Start your land ownership journey with a deposit from ₦750,000 — not the full purchase price.</p>
+      </div>
+      <div class="feat reveal">
+        <div class="ico"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M17 7h4v4"/></svg></div>
+        <h3>Built for appreciation</h3>
+        <p>Positioned in a corridor already seeing rapid infrastructure growth and rising demand.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="section bg-black" id="pricing">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">Plot Sizes &amp; Pricing</span>
+      <h2>Choose the plot that fits your goals</h2>
+      <p>Whether you're building a home, growing an investment portfolio, or securing land for your family's future.</p>
+    </div>
+    <div class="pricing-grid">
+      <div class="price-card reveal">
+        <div class="size">200 <span>SQMS</span></div>
+        <div class="divider"></div>
+        <div class="row"><span class="lbl">Outright Price</span><span class="out">₦12M</span></div>
+        <div class="row"><span class="lbl">Initial Deposit</span><span class="dep">₦750,000</span></div>
+        <a href="#lead" class="btn btn-gold">Reserve This Plot</a>
+      </div>
+      <div class="price-card popular reveal">
+        <div class="size">300 <span>SQMS</span></div>
+        <div class="divider"></div>
+        <div class="row"><span class="lbl">Outright Price</span><span class="out">₦18M</span></div>
+        <div class="row"><span class="lbl">Initial Deposit</span><span class="dep">₦1,000,000</span></div>
+        <a href="#lead" class="btn btn-gold">Reserve This Plot</a>
+      </div>
+      <div class="price-card reveal">
+        <div class="size">500 <span>SQMS</span></div>
+        <div class="divider"></div>
+        <div class="row"><span class="lbl">Outright Price</span><span class="out">₦30M</span></div>
+        <div class="row"><span class="lbl">Initial Deposit</span><span class="dep">₦1,500,000</span></div>
+        <a href="#lead" class="btn btn-gold">Reserve This Plot</a>
+      </div>
+      <div class="price-card reveal">
+        <div class="size">1,000 <span>SQMS</span></div>
+        <div class="divider"></div>
+        <div class="row"><span class="lbl">Outright Price</span><span class="out">₦60M</span></div>
+        <div class="row"><span class="lbl">Initial Deposit</span><span class="dep">₦2,000,000</span></div>
+        <a href="#lead" class="btn btn-gold">Reserve This Plot</a>
+      </div>
+    </div>
+    <p class="pricing-note reveal">Flexible deposit plans available across every plot size. <strong>You don't need the full amount today — you need to start today.</strong> Reach out now to lock in current prices before the next review.</p>
+  </div>
+</section>
+
+<!-- ============ LIFESTYLE ============ -->
+<section class="section bg-gold" id="lifestyle">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">Lifestyle &amp; Facilities</span>
+      <h2>Not a plot in the middle of nowhere — a resort community</h2>
+      <p>Cityview is a fully planned resort community designed around modern living.</p>
+    </div>
+    <div class="life-grid">
+      <div class="life reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M9 9h6v6H9z"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M1 9h3M1 15h3M20 9h3M20 15h3"/></svg></div>
+        <div><h4>Artificial Intelligence Hub</h4><p>A first for estates in this category.</p></div>
+      </div>
+      <div class="life reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a7 7 0 0 0-7 7c0 3 2 5 2 5h10s2-2 2-5a7 7 0 0 0-7-7z"/><path d="M9 21h6M10 18v3M14 18v3"/></svg></div>
+        <div><h4>Recreational Centre</h4><p>Space to unwind, connect and enjoy resort-style living.</p></div>
+      </div>
+      <div class="life reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM17 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/><path d="M5 17V7a2 2 0 0 1 2-2h6l4 5v7"/><path d="M13 5v5h4"/></svg></div>
+        <div><h4>Electric Car Charger Port</h4><p>Future-proofed for where mobility is headed.</p></div>
+      </div>
+      <div class="life reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="7" r="3"/><path d="M12 10v9M8 21h8"/><path d="M5 5l2 2M19 5l-2 2"/></svg></div>
+        <div><h4>Mini Polo Course</h4><p>Elevated leisure, right at home.</p></div>
+      </div>
+      <div class="life reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 18V4l6 3-6 3"/><circle cx="12" cy="20" r="1.5"/></svg></div>
+        <div><h4>Mini Golf Course</h4><p>Recreation without leaving the estate.</p></div>
+      </div>
+      <div class="life reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4M6 4h12v3a6 6 0 0 1-12 0V4z"/><path d="M18 5h2a2 2 0 0 1 0 4h-2M6 5H4a2 2 0 0 0 0 4h2"/></svg></div>
+        <div><h4>Golf Club</h4><p>A true lifestyle upgrade for residents and investors alike.</p></div>
+      </div>
+    </div>
+    <p class="life-foot reveal">This is what separates Cityview from ordinary land — <strong>you're not just buying a plot, you're buying into a lifestyle and an appreciating asset at the same time.</strong></p>
+  </div>
+</section>
+
+<!-- ============ INVEST NOW ============ -->
+<section class="section bg-white" id="invest">
+  <div class="wrap">
+    <div class="invest">
+      <div class="copy reveal">
+        <span class="kicker">Why Invest Now</span>
+        <h2 style="font-size:clamp(1.8rem,3.4vw,2.6rem);margin-bottom:22px;">This is the window. Not next quarter. <span class="gold">Now.</span></h2>
+        <p>Land in Gousa, Idu is appreciating fast — and that trend is only accelerating. Infrastructure development, proximity to major transit and commercial hubs, and rising diaspora and investor demand are pushing prices upward <strong>month after month.</strong></p>
+        <p>Here's the reality: every plot sold moves this estate closer to sold-out. Every price review moves the entry cost higher. <strong>Buyers who act now lock in today's price — buyers who wait pay tomorrow's.</strong></p>
+        <p class="punch">If you've been planning to invest in Abuja real estate, this is the window.</p>
+      </div>
+      <div class="invest-visual reveal">
+        <div class="stat-tile">
+          <div class="big">₦750K</div>
+          <div class="lab">Entry deposit today — before the next phase price review</div>
+          <div class="spark"><svg width="60" height="30" viewBox="0 0 60 30" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 26L14 18L26 22L38 10L50 12L58 3"/></svg></div>
+        </div>
+        <div class="stat-tile">
+          <div class="big">4 corridors</div>
+          <div class="lab">Within reach — Airport Rd, Lifecamp, Jabi &amp; Karimo</div>
+        </div>
+        <div class="stat-tile">
+          <div class="big">5 min</div>
+          <div class="lab">From Idu Train Station — Abuja's key rail transit hub</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section bg-black" id="how">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">How It Works</span>
+      <h2>Secured, verified land ownership in four simple steps</h2>
+      <p>Getting started takes minutes — and puts you on the path to owning verified land.</p>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="num"></div><h4>Submit your details</h4><p>Tell us the plot size you're interested in.</p></div>
+      <div class="step reveal"><div class="num"></div><h4>Get a callback fast</h4><p>Our team walks you through pricing, title documents and site details — no pressure, just clarity.</p></div>
+      <div class="step reveal"><div class="num"></div><h4>Secure your plot</h4><p>Pay your deposit and lock in your current price before the next review.</p></div>
+      <div class="step reveal"><div class="num"></div><h4>Own it</h4><p>Receive your allocation letter and title documentation, and start tracking your investment grow.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LEAD FORM ============ -->
+<section class="section bg-black" id="lead">
+  <div class="wrap">
+    <div class="lead-box reveal">
+      <div class="lead-left">
+        <h2>Get the Full Cityview Estate Brochure &amp; Pricing — <span class="gold">Free</span></h2>
+        <p>Enter your details and our team will reach out within 24 hours with full pricing, site plans, and payment options. No obligation — just the information you need to make a confident decision.</p>
+        <div class="assure">
+          <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Full pricing &amp; payment plans</div>
+          <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Site plans &amp; title documents</div>
+          <div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg> Response within 24 hours</div>
+        </div>
+      </div>
+      <div class="lead-right">
+        <form id="leadForm" novalidate>
+          <div class="field">
+            <label for="name">Full Name <span class="req">*</span></label>
+            <input type="text" id="name" name="name" placeholder="e.g. Chinedu Okafor" required />
+            <span class="err">Please enter your name.</span>
+          </div>
+          <div class="field">
+            <label for="phone">Phone Number <span class="req">*</span> <span style="font-weight:400;color:#6b665e;">(WhatsApp preferred)</span></label>
+            <input type="tel" id="phone" name="phone" placeholder="e.g. 0803 000 0000" required />
+            <span class="err">Please enter a valid phone number.</span>
+          </div>
+          <div class="field">
+            <label for="email">Email Address <span class="req">*</span></label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required />
+            <span class="err">Please enter a valid email.</span>
+          </div>
+          <div class="field">
+            <label for="location">Location</label>
+            <input type="text" id="location" name="location" placeholder="e.g. Abuja, Nigeria" />
+          </div>
+          <div class="field">
+            <label for="buyerType">Are you purchasing as</label>
+            <select id="buyerType" name="buyerType">
+              <option value="" disabled selected>Select an option</option>
+              <option value="Individual buyer">Individual buyer</option>
+              <option value="Company / Corporate entity">Company / Corporate entity</option>
+              <option value="Joint investment">Joint investment</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="reason">What is your primary reason for purchasing?</label>
+            <select id="reason" name="reason">
+              <option value="" disabled selected>Select an option</option>
+              <option value="Land banking (future resale)">Land banking (future resale)</option>
+              <option value="Personal development">Personal development</option>
+              <option value="Commercial development">Commercial development</option>
+              <option value="Legacy / family asset">Legacy / family asset</option>
+              <option value="Portfolio diversification">Portfolio diversification</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="plots">How many plots are you considering?</label>
+            <select id="plots" name="plots">
+              <option value="" disabled selected>Select an option</option>
+              <option value="1 plot">1 plot</option>
+              <option value="2–3 plots">2–3 plots</option>
+              <option value="4+ plots">4+ plots</option>
+              <option value="Undecided">Undecided</option>
+              <option value="Interested in being a Registered Realtor">Interested in being a Registered Realtor</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="deposit">Can you commit to the ₦750,000 initial deposit within</label>
+            <select id="deposit" name="deposit">
+              <option value="" disabled selected>Select an option</option>
+              <option value="Immediately (0–7 days)">Immediately (0–7 days)</option>
+              <option value="2–4 weeks">2–4 weeks</option>
+              <option value="1–3 months">1–3 months</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="budget">What is your estimated budget for this investment?</label>
+            <select id="budget" name="budget">
+              <option value="" disabled selected>Select an option</option>
+              <option value="₦6m – ₦10m">₦6m – ₦10m</option>
+              <option value="₦10m – ₦20m">₦10m – ₦20m</option>
+              <option value="₦20m+">₦20m+</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="timeline">When are you looking to secure desired plot?</label>
+            <select id="timeline" name="timeline">
+              <option value="" disabled selected>Select an option</option>
+              <option value="Immediately">Immediately</option>
+              <option value="Within 30 days">Within 30 days</option>
+              <option value="Within 45 days">Within 45 days</option>
+              <option value="Asap">Asap</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="building">Are you willing to start building within 6 months?</label>
+            <select id="building" name="building">
+              <option value="" disabled selected>Select an option</option>
+              <option value="Yes">Yes</option>
+              <option value="No">No</option>
+              <option value="Maybe">Maybe</option>
+              <option value="Yes Asap">Yes Asap</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-gold btn-lg">Send My Details Now</button>
+          <p class="form-note">🔒 Your information is safe with us. No spam, ever.</p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST ============ -->
+<section class="section bg-white" id="trust">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <span class="kicker">Trust</span>
+      <h2>Why Serious Buyers Trust Braudy Global</h2>
+      <p>We've built our name on one principle: <span class="gold">never sell land a buyer will regret owning.</span></p>
+    </div>
+    <div class="trust-grid">
+      <div class="trust-item reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <div><h4>Legally verified, always</h4><p>Every property is legally verified before it's ever listed — no shortcuts, no grey areas.</p></div>
+      </div>
+      <div class="trust-item reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M9 13h6M9 17h4"/></svg></div>
+        <div><h4>Transparent documentation</h4><p>Clear documentation at every payment stage, so you always know exactly where your money and investment stand.</p></div>
+      </div>
+      <div class="trust-item reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg></div>
+        <div><h4>Diaspora-friendly process</h4><p>Virtual site tours, WhatsApp video walkthroughs, and remote purchase support for buyers anywhere in the world.</p></div>
+      </div>
+      <div class="trust-item reveal">
+        <div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M8 21h8M12 17v4"/><path d="M6 4h12v3a6 6 0 0 1-12 0V4z"/><path d="M18 5h2a2 2 0 0 1 0 4h-2M6 5H4a2 2 0 0 0 0 4h2"/></svg></div>
+        <div><h4>A proven track record</h4><p>Delivering on land promises across Abuja, backed by real buyers and real allocations.</p></div>
+      </div>
+    </div>
+    <p class="trust-foot reveal">You're not just buying land. You're buying into a company that has done this right, again and again.</p>
+  </div>
+</section>
+
+<!-- ============ CLOSING CTA ============ -->
+<section class="closing" id="closing">
+  <div class="wrap reveal">
+    <span class="kicker">Last Call</span>
+    <h2>Don't Wait. Secure Your Plot at Cityview Today.</h2>
+    <p>Plots at current prices are limited, and every sale brings this estate closer to its next price review. If you've been waiting for a sign to invest in Abuja land, this is it — before the price you see today becomes the price you missed.</p>
+    <div class="ctas">
+      <a href="#lead" class="btn btn-gold btn-lg">Get Full Estate Details</a>
+      <a href="#lead" class="btn btn-ghost btn-lg">Book a Free Consultation</a>
+    </div>
+    <p class="phone">Or call us directly: <a href="tel:+2349036201383">+234 903 620 1383</a></p>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer>
+  <div class="wrap">
+    <div class="foot-top">
+      <div class="foot-brand">
+        <img src="assets/braudy-logo.png" alt="Braudy Global" class="flogo" />
+        <p>Nigeria's Most Trusted Real Estate Company. Enriching personal economies through verified, appreciating land across Abuja and beyond.</p>
+      </div>
+      <div class="foot-contact">
+        <a href="mailto:info@braudyglobal.com"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg> info@braudyglobal.com</a>
+        <a href="tel:+2349036201383"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3-8.6A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> +234 903 620 1383</a>
+        <a href="#lead"><svg class="wa-ico" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1s-.5-.2-.7.1-.8 1-1 1.2-.4.2-.7.1a8 8 0 0 1-2.4-1.5 9 9 0 0 1-1.6-2c-.2-.3 0-.5.1-.6l.5-.6.3-.5v-.5L9 6.9c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.3.3-1 .9-1 2.3s1 2.7 1.2 2.9 2 3 4.7 4.2c2.3 1 2.7.8 3.2.8.6-.1 1.8-.8 2-1.5.3-.7.3-1.3.2-1.4l-.5-.4zM12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.3A10 10 0 1 0 12 2z"/></svg> Get Full Estate Details</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p class="tagline">Braudy Global Limited — Nigeria's Most Trusted Real Estate Company</p>
+      <p style="margin-top:8px;">&copy; <span id="year"></span> Braudy Global Limited. All rights reserved. &middot; Cityview Park &amp; Resort, Gousa, Idu, Abuja.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating WhatsApp removed — site already has one globally -->
+
+<script>
+(function () {
+  "use strict";
+
+  var WA_NUMBER = "2349036201383"; // Braudy Global WhatsApp
+
+  function waLink(msg) {
+    return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(msg || "Hi Braudy Global, I'd like details about Cityview Park & Resort.");
+  }
+
+  // Header scroll state
+  var header = document.getElementById("header");
+  function onScroll() {
+    if (window.scrollY > 30) header.classList.add("scrolled");
+    else header.classList.remove("scrolled");
+  }
+  window.addEventListener("scroll", onScroll, { passive: true });
+  onScroll();
+
+  // Mobile menu
+  var burger = document.getElementById("burger");
+  var menu = document.getElementById("mobileMenu");
+  var overlay = document.getElementById("overlay");
+  function toggleMenu(open) {
+    var isOpen = typeof open === "boolean" ? open : !menu.classList.contains("open");
+    menu.classList.toggle("open", isOpen);
+    overlay.classList.toggle("open", isOpen);
+    burger.classList.toggle("open", isOpen);
+    burger.setAttribute("aria-expanded", String(isOpen));
+    document.body.style.overflow = isOpen ? "hidden" : "";
+  }
+  burger.addEventListener("click", function () { toggleMenu(); });
+  overlay.addEventListener("click", function () { toggleMenu(false); });
+  menu.querySelectorAll("a").forEach(function (a) {
+    a.addEventListener("click", function () { toggleMenu(false); });
+  });
+
+  // Scroll reveal
+  var reveals = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("in");
+          io.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: "0px 0px -40px 0px" });
+    reveals.forEach(function (r, i) {
+      r.style.transitionDelay = (i % 4) * 70 + "ms";
+      io.observe(r);
+    });
+  } else {
+    reveals.forEach(function (r) { r.classList.add("in"); });
+  }
+
+  // Lead form
+  var form = document.getElementById("leadForm");
+
+  function setInvalid(field, bad) {
+    field.closest(".field").classList.toggle("invalid", bad);
+  }
+  function isEmail(v) { return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v); }
+  function isPhone(v) { return v.replace(/[^0-9]/g, "").length >= 10; }
+
+  form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    var name = form.name;
+    var phone = form.phone;
+    var email = form.email;
+
+    var ok = true;
+    if (!name.value.trim()) { setInvalid(name, true); ok = false; } else setInvalid(name, false);
+    if (!isPhone(phone.value)) { setInvalid(phone, true); ok = false; } else setInvalid(phone, false);
+    if (!isEmail(email.value)) { setInvalid(email, true); ok = false; } else setInvalid(email, false);
+
+    if (!ok) {
+      var firstBad = form.querySelector(".invalid input, .invalid select");
+      if (firstBad) firstBad.focus();
+      return;
+    }
+
+    function val(f) { return f && f.value ? f.value : "—"; }
+
+    // Build WhatsApp handoff message from the submitted lead
+    var msg =
+      "Hi Braudy Global! I'd like the full Cityview Park & Resort details.\n\n" +
+      "Name: " + name.value.trim() + "\n" +
+      "Phone: " + phone.value.trim() + "\n" +
+      "Email: " + email.value.trim() + "\n" +
+      "Location: " + val(form.location).trim() + "\n" +
+      "Purchasing as: " + val(form.buyerType) + "\n" +
+      "Primary reason: " + val(form.reason) + "\n" +
+      "Plots considering: " + val(form.plots) + "\n" +
+      "Deposit timeframe: " + val(form.deposit) + "\n" +
+      "Estimated budget: " + val(form.budget) + "\n" +
+      "Timeline to secure: " + val(form.timeline) + "\n" +
+      "Build within 6 months: " + val(form.building);
+
+    // Redirect to the dedicated confirmation page, passing the lead's name
+    // and the pre-built WhatsApp message so it can render the WhatsApp button.
+    var params =
+      "name=" + encodeURIComponent(name.value.trim()) +
+      "&wa=" + encodeURIComponent(msg);
+    window.location.href = "thank-you.html?" + params;
+  });
+
+  // Live validation cleanup
+  ["name", "phone", "email"].forEach(function (id) {
+    var el = document.getElementById(id);
+    el.addEventListener("input", function () {
+      if (el.closest(".field").classList.contains("invalid")) setInvalid(el, false);
+    });
+  });
+
+  // Year
+  document.getElementById("year").textContent = (new Date()).getFullYear();
+})();
+</script>
+</body>
+</html>

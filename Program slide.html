@@ -1,0 +1,118 @@
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+
+<style>
+  .mj-wrap{
+    width:100%;
+    background:#F8F5EB;
+    padding:64px 0;
+    font-family:'Inter',Arial,Helvetica,sans-serif;
+    box-sizing:border-box;
+  }
+  .mj-inner{max-width:1100px;margin:0 auto;text-align:center;padding:0 20px;box-sizing:border-box;}
+  .mj-title{
+    margin:0 0 48px;
+    font-size:24px;
+    font-weight:500;               /* Inter medium */
+    color:#231F20;
+    line-height:1.3;
+  }
+
+  /* Horizontal scroll track */
+  .mj-scroll{
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+    scrollbar-width:thin;
+    padding-bottom:8px;             /* room for scrollbar */
+  }
+  .mj-track{
+    display:flex;
+    align-items:flex-start;
+    position:relative;
+    min-width:max-content;          /* let steps keep their width, no squishing */
+    padding:0 5%;
+  }
+  /* Connecting line */
+  .mj-track::before{
+    content:"";
+    position:absolute;
+    left:5%;right:5%;top:22px;
+    height:2px;background:#D9D9D9;z-index:1;
+  }
+
+  .mj-step{
+    position:relative;
+    z-index:2;
+    width:150px;
+    flex:0 0 150px;                 /* fixed width => scrolls instead of shrinking */
+    text-align:center;
+  }
+  .mj-dot{
+    width:44px;height:44px;border-radius:50%;
+    margin:0 auto;
+    display:flex;align-items:center;justify-content:center;
+    font-size:18px;color:#FFFFFF;
+    background:#FFFFFF;border:2px solid #231F20;color:#231F20;
+  }
+  .mj-dot.is-start{background:#231F20;color:#FFFFFF;border-color:#231F20;}
+  .mj-dot.is-end{background:#DBC554;color:#FFFFFF;border-color:#DBC554;}
+  .mj-label{margin-top:18px;font-size:16px;font-weight:700;color:#231F20;}
+  .mj-sub{margin-top:6px;font-size:13px;color:#666;}
+
+  @media (max-width:600px){
+    .mj-wrap{padding:48px 0;}
+    .mj-inner{padding:0 16px;}
+    .mj-title{font-size:24px;margin-bottom:36px;}
+    .mj-step{width:128px;flex-basis:128px;}
+  }
+</style>
+
+<div class="mj-wrap">
+  <div class="mj-inner">
+    <h2 class="mj-title">Your Membership Journey</h2>
+
+    <!-- Timeline (scrolls horizontally) -->
+    <div class="mj-scroll">
+      <div class="mj-track">
+
+        <div class="mj-step">
+          <div class="mj-dot is-start">👥</div>
+          <div class="mj-label">Join</div>
+          <div class="mj-sub">Register &amp; Orient</div>
+        </div>
+
+        <div class="mj-step">
+          <div class="mj-dot">📖</div>
+          <div class="mj-label">Learn</div>
+          <div class="mj-sub">Workshops &amp; PD</div>
+        </div>
+
+        <div class="mj-step">
+          <div class="mj-dot">👥</div>
+          <div class="mj-label">Connect</div>
+          <div class="mj-sub">Mentors &amp; Network</div>
+        </div>
+
+        <div class="mj-step">
+          <div class="mj-dot">🏛</div>
+          <div class="mj-label">Lead</div>
+          <div class="mj-sub">Governance &amp; CLI</div>
+        </div>
+
+        <div class="mj-step">
+          <div class="mj-dot">📈</div>
+          <div class="mj-label">Grow</div>
+          <div class="mj-sub">Global Reach</div>
+        </div>
+
+        <div class="mj-step">
+          <div class="mj-dot is-end">🚀</div>
+          <div class="mj-label">Launch</div>
+          <div class="mj-sub">Global Career</div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</div>
