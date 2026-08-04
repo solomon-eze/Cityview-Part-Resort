@@ -1,8 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "PowerShell(Start-Process \"c:\\\\Users\\\\ezeso\\\\OneDrive\\\\Desktop\\\\Braudy new campaign\\\\index.html\")",
-      "PowerShell(Start-Process \"c:\\\\Users\\\\ezeso\\\\OneDrive\\\\Desktop\\\\Braudy new campaign\\\\thank-you.html?name=Chinedu&wa=Hi%20Braudy%20Global\")"
-    ]
-  }
-}
