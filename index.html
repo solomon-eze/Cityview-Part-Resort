@@ -174,7 +174,7 @@
     aspect-ratio: 3 / 3.4;
     background-image:
       linear-gradient(180deg, rgba(20,16,8,0.15) 18%, rgba(20,16,8,0.92)),
-      url("assets/city view flyer.jpeg");
+      url("https://braudyglobal.com/wp-content/uploads/2026/08/city-view-flyer.jpeg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
@@ -402,11 +402,20 @@
     .nav-links { display: none; }
     .burger { display: flex; }
   }
+  /* Tablet only — center the entire hero content */
+  @media (min-width: 601px) and (max-width: 980px) {
+    .hero-copy { text-align: center; }
+    .hero-copy .sub { margin-left: auto; margin-right: auto; }
+    .hero-ctas { justify-content: center; }
+    .hero-stats { justify-content: center; }
+    .hero-card { margin-left: auto; margin-right: auto; }
+  }
   @media (max-width: 600px) {
     .wrap { padding: 0 18px; }
     .section { padding: 80px 0; }
     .cards-4, .pricing-grid, .steps, .life-grid, .trust-grid { grid-template-columns: 1fr; }
     .hero { padding: 130px 0 70px; }
+    .hero h1 { text-align: center; }
     .hero-stats { gap: 26px; }
     .lead-left, .lead-right { padding: 38px 28px; }
     .hero-ctas .btn, .closing .ctas .btn { width: 100%; }
@@ -426,7 +435,7 @@
 <header id="header">
   <div class="wrap nav">
     <a href="#top" class="logo" aria-label="Braudy Global — Cityview Park & Resort">
-      <img src="assets/braudy-logo.png" alt="Braudy Global" />
+      <img src="https://braudyglobal.com/wp-content/uploads/2026/08/braudy-logo.png" alt="Braudy Global" />
     </a>
     <nav class="nav-links" aria-label="Primary">
       <a href="#why" class="link">Why Cityview</a>
@@ -822,7 +831,7 @@
   <div class="wrap">
     <div class="foot-top">
       <div class="foot-brand">
-        <img src="assets/braudy-logo.png" alt="Braudy Global" class="flogo" />
+        <img src="https://braudyglobal.com/wp-content/uploads/2026/08/braudy-logo.png" alt="Braudy Global" class="flogo" />
         <p>Nigeria's Most Trusted Real Estate Company. Enriching personal economies through verified, appreciating land across Abuja and beyond.</p>
       </div>
       <div class="foot-contact">
